@@ -17,6 +17,7 @@
 		+ Sắp xếp theo giá:
 			. Tăng dần 
 			. Giảm dần
+                + Nút thêm vào giỏ hàng
 		+ Phân trang pagination
 
 	- Giỏ hàng:
@@ -27,6 +28,7 @@
 				. Số lượng (cho phép người dùng thay đổi trực tiếp,   0 < số lượng mỗi sp < 10)
 				. giá: cập nhật giá khi giỏ hàng thay đổi , số lượng sp thay đổi
 				. nút checkout -> lưu dữ liệu đơn hàng, chuyển sang form nhập thông tin khách hàng
+                                . nút remove 1 sản phẩm ra khỏi giỏ hàng
 		+ Form nhập thông tin khách hàng:
 			. Tên khách hàng: Tối đa 50 ký tự
 			. Số điện thoại: 10 - 11 số

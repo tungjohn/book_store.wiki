@@ -1,49 +1,72 @@
-MODULE BÁN SÁCH
+# Website BÁN SÁCH
 
-Tính năng:
+## Tính năng:
 
-Site:
+### Site:
 	
 	- List sản phẩm:
-		+ Tên sách: không quá 100 ký tự
-		+ Tác giả: không quá 100 ký tự
-		+ Danh mục: không quá 100 ký tự
+		+ Tên sách: 
+		+ Tác giả: 
+		+ Danh mục: 
 		+ Ảnh:
-		+ Mô tả: không quá 100 ký tự
+		+ Mô tả: 
 		+ Tìm kiếm: 
-			. theo tên 
-			. danh mục 
-			. tác giả
+			. Theo tên 
+			. Danh mục 
+			. Tác giả
 		+ Sắp xếp theo giá:
-			. tăng dần 
-			. giảm dần
-		+ phân trang pagination
+			. Tăng dần 
+			. Giảm dần
+		+ Phân trang pagination
+
 	- Giỏ hàng:
-		+ list sản phẩm khách hàng đã cho vào giỏ:
+		+ List sản phẩm khách hàng đã cho vào giỏ:
 				. STT
 				. Tên Sp:
+				. Ảnh minh họa
 				. Số lượng (cho phép người dùng thay đổi trực tiếp,   0 < số lượng mỗi sp < 10)
 				. giá: cập nhật giá khi giỏ hàng thay đổi , số lượng sp thay đổi
+				. nút checkout -> lưu dữ liệu đơn hàng, chuyển sang form nhập thông tin khách hàng
 		+ Form nhập thông tin khách hàng:
 			. Tên khách hàng: Tối đa 50 ký tự
 			. Số điện thoại: 10 - 11 số
 			. Email: 
-			. Địa chỉ: 
+			. Địa chỉ giao hàng: 
 				Select tỉnh/thành phố/ phường
 				input Nhập số nhà, tên đường
-				-> lưu vào order_detail 1 trường
+				-> lưu vào order_detail 1 trường địa chỉ duy nhất
 			. Đơn vị vận chuyển: Select: J&T, GHN, GHTK....
-		+ Lưu thông tin đơn hàng vào hệ thống
+		-> Lưu thông tin đơn hàng vào hệ thống
 	 
 	
-Admin:
-
-	- Main: 
+### Admin:
+	- Main: hiển thị
 		+ Tổng sản phẩm
 		+ Tổng số đơn hàng
-	- CRUD sản phẩm:
-	
+
+	- CRUD sản phẩm:**
+		+ READ (List sản phẩm): ID, Tên sách, Ảnh, Tác Giả, Danh mục, Mô tả, Giá
+		+ CREATE (Thêm sản phẩm): Tên sách,Ảnh, Tác Giả, Danh mục, Mô tả, Giá
+		+ UPDATE (Sửa sản phẩm): Tên sách,Ảnh, Tác Giả, Danh mục, Mô tả, Giá
+		+ DELETE (Xóa sản phẩm): Xóa theo id, Hiển thị thông báo xác nhận xóa
+
 	- CRUD Danh mục:
-	
+		+ READ (List danh mục): ID, Tên danh mục Ảnh,  Mô tả
+		+ CREATE (Thêm danh mục): Tên danh mục Ảnh,  Mô tả
+		+ UPDATE (Sửa danh mục): Tên danh mục Ảnh,  Mô tả
+		+ DELETE (Xóa danh mục): Xóa theo id danh mục, Hiển thị thông báo xác nhận xóa
+
 	- Xem chi tiết đơn hàng đã đặt:
-	
+		+ ID đơn hàng
+		+ Tên khách hàng
+		+ Email khách hàng
+		+ Số điện thoại
+		+ Địa chỉ
+		+ Đơn vị vận chuyển
+		+ Danh sách sản phẩm trong đơn hàng:
+			. Id sản phẩm
+			. Tên sản phẩm
+			. Ảnh sản phẩm
+			. Giá sản phẩm
+			. Số lượng
+			. Tổng tiền đơn hàng

@@ -72,3 +72,56 @@
 			. Giá sản phẩm
 			. Số lượng
 			. Tổng tiền đơn hàng
+
+### Database: (Bookstory)
+CREATE TABLE `nv4_vi_book_order_detail` (
+  `order_id` int(11) NOT NULL COMMENT 'Id đơn hàng',
+  `product_id` int(11) NOT NULL COMMENT 'id sản phẩm',
+  `quantity` int(11) NOT NULL COMMENT 'Số lượng sản phẩm',
+  `price` float NOT NULL COMMENT 'Giả của sản phẩm'
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+COMMIT;
+
+CREATE TABLE `nv4_vi_book_product` (
+  `id` int(10) UNSIGNED NOT NULL,
+  `name` varchar(255) COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT 'Tên sản phẩm',
+  `image` varchar(200) CHARACTER SET utf8 COLLATE utf8_unicode_ci DEFAULT NULL COMMENT 'Ảnh ',
+  `price` float NOT NULL COMMENT 'giá sản phẩm',
+  `sale_price` float DEFAULT 0 COMMENT 'Giá sản phẩm khuyến mãi',
+  `content` text CHARACTER SET utf8 COLLATE utf8_unicode_ci DEFAULT NULL COMMENT 'Nôi dung sản phẩm',
+  `slug` varchar(200) CHARACTER SET utf8 COLLATE utf8_unicode_ci NOT NULL,
+  `category_id` int(11) NOT NULL COMMENT 'id danh mục',
+  `status` tinyint(1) DEFAULT 1 COMMENT 'Hiển thị',
+  `weight` int(10) DEFAULT 1,
+  `active` tinyint(4) DEFAULT 1,
+  `created_at` timestamp NOT NULL DEFAULT current_timestamp(),
+  `updated_at` timestamp NOT NULL DEFAULT current_timestamp()
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE `nv4_vi_book_category` (
+  `id` int(10) UNSIGNED NOT NULL,
+  `name` varchar(100) CHARACTER SET utf8 COLLATE utf8_unicode_ci NOT NULL COMMENT 'Tên danh mục sản phẩm',
+  `status` tinyint(1) DEFAULT 1 COMMENT 'Hiển thị',
+  `slug` varchar(100) CHARACTER SET utf8 COLLATE utf8_unicode_ci NOT NULL,
+  `weight` int(10) DEFAULT 1,
+  `active` tinyint(4) DEFAULT 1,
+  `created_at` timestamp NOT NULL DEFAULT current_timestamp(),
+  `updated_at` timestamp NOT NULL DEFAULT current_timestamp()
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+ALTER TABLE `nv4_vi_book_product`
+  ADD PRIMARY KEY (`id`);
+
+ALTER TABLE `nv4_vi_book_product`
+  MODIFY `id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT;
+
+ALTER TABLE `nv4_vi_book_orders`
+  ADD PRIMARY KEY (`id`);
+ALTER TABLE `nv4_vi_book_orders`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
+ALTER TABLE `nv4_vi_book_category`
+  ADD PRIMARY KEY (`id`);
+ALTER TABLE `nv4_vi_book_category`
+  MODIFY `id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT;
+COMMIT;

@@ -64,7 +64,7 @@
 		+ Email khách hàng
 		+ Số điện thoại
 		+ Địa chỉ
-		+ Đơn vị vận chuyển
+		+ Đơn vị vận chuyển ->bổ sung sau
 		+ Danh sách sản phẩm trong đơn hàng:
 			. Id sản phẩm
 			. Tên sản phẩm
@@ -72,4 +72,13 @@
 			. Giá sản phẩm
 			. Số lượng
 			. Tổng tiền đơn hàng
+
+
+	- Sửa chi tiết đơn hàng đã đặt:
+		+ Xóa sản phẩm khỏi đơn hàng
+		+ Chuyển trạng thái đơn hàng
+		+ Sửa các thông tin trong đơn hàng
+		+ Xóa đơn hàng khỏi hệ thống
+
+
 

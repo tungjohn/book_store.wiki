@@ -6,17 +6,17 @@
 	
 	- List sản phẩm:
 		+ Tên sách: 
-		+ Tác giả: 
+		+ Tác giả: ->bổ sung sau
 		+ Danh mục: 
 		+ Ảnh:
 		+ Mô tả: 
 		+ Tìm kiếm: 
-			. Theo tên 
+			. Theo tên ->bổ sung sau
 			. Danh mục 
-			. Tác giả
+			. Tác giả ->bổ sung sau
 		+ Sắp xếp theo giá:
-			. Tăng dần 
-			. Giảm dần
+			. Tăng dần ->bổ sung sau
+			. Giảm dần ->bổ sung sau
                 + Nút thêm vào giỏ hàng
 		+ Phân trang pagination
 
